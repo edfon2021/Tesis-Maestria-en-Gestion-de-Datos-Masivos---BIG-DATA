@@ -6,8 +6,8 @@ import pandas as pd
 from azure.cosmos import CosmosClient, exceptions
 
 ## Conexion directa con BD de Viviendas registradas
-ENDPOINT = "https://api-modelo.documents.azure.com:443/"
-KEY = "KBiOgWjeQvFQsPsyYfk71acw8H1B9kwD62YgyeJEJyhILsqlwK9II7TS1tUUPABmbgFZkK0gEf4hACDbKlUWhQ=="
+ENDPOINT = "escriba el endpoint"
+KEY = "escriba el key"
 DATABASE_NAME = "InmobiliariaDB"
 CONTAINER_NAME = "Viviendas"
 
